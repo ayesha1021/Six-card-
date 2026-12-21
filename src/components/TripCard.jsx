@@ -6,7 +6,7 @@ export default function TripCard(props)
             alt={props.name}/>
             <h2>{props.name}</h2>
             <p>{props.description}</p>
-            <p>Price: ${props.price}</p>
+            <p>Price: AED{props.price}</p>
             <p>Duration: {props.duration}</p>
             <p>Description:{props.description}</p>
         </div>

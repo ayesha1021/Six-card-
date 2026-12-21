@@ -25,8 +25,11 @@ export default function App(){
 
   //filtered trips according to selected region
   const filteredTrips = trips.filter((trip) => {
+     const regions = Array.isArray(trip.region)
+    ? trip.region
+    : [trip.region];
     return (
-      selectedRegion === 'All' || trip.region.split("/").includes(selectedRegion)
+      selectedRegion === 'All' || regions.includes(selectedRegion)
     );
   });
   return (

@@ -11,6 +11,7 @@ export default function RegionFilter({ selectedRegion, onRegionChange }) {
         <option value="All">All</option>
         <option value="Asia">Asia</option>
         <option value="Europe">Europe</option>
+        <option value="Middle East">Middle East</option>
       </select>
     </div>
   );

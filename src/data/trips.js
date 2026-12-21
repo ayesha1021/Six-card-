@@ -8,16 +8,16 @@ const trips =[
         price: 500,
         duration:"5 Days",
         description: "Breathtaking mountains and scenic valleys.",
-        imageUrl:"https://d3owbckoeihl9o.cloudfront.net/images/10adv/wp-content/uploads/2020/07/AdventureOO-Skardu-Valley-Overland-Tour-16-Satpara-Lake-on-guided-Overland-Tour-in-Skardu-Valley-Pakistan.jpg"
+        imageUrl:"https://plus.unsplash.com/premium_photo-1697730198247-ed3c72ecf932?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
     },
     {
         id: 2,
         name :"Turkey",
-        region: "Europe/Asia",
+        region: ["Europe", "Asia"],
         price: 700,
         duration:"10 Days",
         description: "Explore the rich culture and history of Turkey",
-        imageUrl:"https://t3.ftcdn.net/jpg/02/15/62/92/360_F_215629284_nedbwt8IITiCnNpp5HVmkYS6JDu7qTRU.jpg"
+        imageUrl:"https://plus.unsplash.com/premium_photo-1691338312403-e9f7f7984eeb?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
     },
     {
         id: 3,
@@ -26,7 +26,7 @@ const trips =[
         price: 1200,
         duration:"7 Days",
         description: "Experience the city of lights",
-        imageUrl:"https://img.magnific.com/premium-photo/view-paris-france_110893-1675.jpg?semt=ais_hybrid&w=740&q=80"
+        imageUrl:"https://images.unsplash.com/photo-1511739001486-6bfe10ce785f?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
     },
     {
         id: 4,
@@ -35,25 +35,25 @@ const trips =[
         price: 1500,
         duration:"9 Days",
         description: "Relax on the pristine beaches of the Maldives",
-        imageUrl:"https://shaleewanders.com/wp-content/uploads/2025/12/IMG_9849-2-scaled.jpg"
+        imageUrl:"https://images.unsplash.com/photo-1586495985096-787fb4a54ac0?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
     },
     {
         id: 5,
         name :"Dubai",
-        region: "Asia",
+        region: "Middle East",
         price: 1000,
         duration:"4 Days",
         description: "Experience the luxury of Dubai",
-        imageUrl:"https://img.magnific.com/premium-photo/visuals-from-dubai-uae_1514246-1912.jpg?semt=ais_hybrid&w=740&q=80"
+        imageUrl:"https://images.unsplash.com/photo-1628859017536-c2f1d69f3c84?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
     },
     {
         id: 6,
         name :"Riyadh",
-        region: "Asia",
+        region: "Middle East",
         price: 650,
         duration:"8 Days",
         description: "Explore the charm of Riyadh",
-        imageUrl:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8LzRSp-DhGiggBqafQtCst7fZJLAyDRtpBEf6PnnnuM87DLK3rPEjh0Y&s=10"
+        imageUrl:"https://images.unsplash.com/photo-1663900108404-a05e8bf82cda?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
     }
 ];
 export default trips;
